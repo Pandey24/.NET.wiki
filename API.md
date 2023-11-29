@@ -11,22 +11,23 @@ RESTful APIs are a specific type of web API that adhere to the principles of RES
 #### SOAP APIs: 
 SOAP APIs, as mentioned earlier, use the XML-based SOAP protocol for communication. They are more rigid and have a formal contract, known as a Web Services Description Language (WSDL), which describes the API's methods, data types, and endpoints.
 
+
 #### GraphQL APIs:
  GraphQL is a query language for APIs developed by Facebook. It allows clients to request exactly the data they need and nothing more, which can reduce the overhead of fetching unnecessary data. Unlike REST APIs, GraphQL APIs have a single endpoint, and clients specify the structure of the response in the query itself.
 
-####JSON-RPC and XML-RPC APIs: 
+#### JSON-RPC and XML-RPC APIs: 
 These are remote procedure call (RPC) APIs that use JSON or XML to format data for communication. JSON-RPC and XML-RPC APIs allow clients to invoke methods on remote servers as if they were local function calls.
 
-####Open APIs (Public APIs): 
+#### Open APIs (Public APIs): 
 Open APIs, also known as public APIs, are made available to developers outside the organization that owns the API. These APIs are usually well-documented and accessible to the public, enabling third-party developers to build applications or services that integrate with the API.
 
 #### Internal APIs (Private APIs):
  Internal APIs, or private APIs, are intended for internal use within an organization. They facilitate communication between different internal services or components of a larger application.
 
-####Partner APIs:
+#### Partner APIs:
  Partner APIs are shared with specific external partners to allow them access to certain functionalities or data, typically in a more controlled manner than open APIs.
 
-####Third-party APIs:
+#### Third-party APIs:
  These are APIs developed by third-party companies or individuals that provide specific services or data, which developers can integrate into their own applications. For example, social media APIs like the Twitter API or payment gateway APIs like PayPal.
 
 Each type of API serves a specific purpose and has its own advantages and limitations. Developers choose the appropriate type based on the requirements of their application and the services they want to integrate with.
